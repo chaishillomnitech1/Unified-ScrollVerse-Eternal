@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0095·2846936F · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # Unified-ScrollVerse-Eternal
+
+> **House Tracker Mark — HT·CODE·0095·2846936F**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 This repository empowers all 16+ ScrollVerse workflows with the reusable 44:Omni Eternal Heartbeat template, integrating caching for speed, matrix testing for scalability, Slack failure alerts, and automated self-healing with scheduled retries. Dynamic external alignment ensures perpetual invocation via ScrollPort at scrollport-xkjtdnvi.manus.space
 
 ---
